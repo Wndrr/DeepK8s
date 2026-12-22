@@ -6,6 +6,7 @@
 
     <ItemGroup>
       <PackageReference Include="KubernetesClient" Version="3.0.16" />
+      <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
 </Project>
